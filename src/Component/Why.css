@@ -1,0 +1,19 @@
+.why{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    gap: 50px;
+    flex-direction: column;
+    align-items: center;
+}
+.why > p{
+    font-family: Queens (woff2), serif;
+    font-size: 54px;
+    cursor: pointer;
+}
+.why > p:hover{
+    text-decoration: underline;
+}
+.why > img{
+    width: 100%;
+}

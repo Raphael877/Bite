@@ -1,0 +1,50 @@
+.best{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.best > h3{
+    font-size: 53px;
+    font-family: Queens (woff2), serif;
+    padding: 40px;
+}
+.best-images{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    gap: 10px;
+    padding-inline: 30px;
+}
+.best-image{
+    width: 25%;
+    height: 100%;
+    border: 1px solid black;
+}
+.best-text{
+    width: 100%;
+    height: 90%;
+    background-image: url(../assets/best.webp);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-size: 22px;
+    padding: 20px;
+}
+.best-button{
+    width: 100%;
+    height: 10%;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.best-button:hover{
+    background-color: #72F2C7;
+    color: black;
+    transition: 0.7s;
+}

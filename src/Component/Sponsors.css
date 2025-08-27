@@ -1,0 +1,19 @@
+.sponsors{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding-inline: 20px;
+}
+.sponsors-images{
+    width: 90%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+img{
+    width: 110px;
+}

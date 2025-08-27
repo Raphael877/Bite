@@ -1,0 +1,103 @@
+.hero{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    background-image: url(../src/assets/bitebackground.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.top-hero{
+    width: 40%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 10vh;
+}
+.top-hero > h1{
+    font-family: Queens (woff2), serif;
+    font-size: 72px;
+    font-weight: 40px;
+    line-height: 57px;
+    margin: 70px;
+}
+.top-hero > p{
+    font-family: "Marr Sans Web", sans-serif;
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+.top-hero > button{
+    width: 380px;
+    margin-left: 90px;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+.top-hero > button:hover{
+    background-color: #72F2C7;
+    cursor: pointer;
+    color: black;
+    transition: 0.7s;
+}
+.bottom-hero{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+}
+.bottom-hero-items{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+}
+.bottom-hero-items-left{
+    display: flex;
+    cursor: pointer;
+    margin-left: 100px;
+    width: 150px;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    position: relative;
+}
+.getoff{
+    border: 1px solid black;
+    font-size: 18px;
+    padding: 10px;
+    background-color: #89f272;
+    color: black;
+}
+.times-div{
+    background-color: #72F2C7;
+    color: black;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 7px;
+    top: 6px;
+}
+.message-icon{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 30px;
+    font-size: 40px;
+    color: white;
+}

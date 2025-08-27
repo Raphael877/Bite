@@ -1,0 +1,52 @@
+.header{
+    width: 100%;
+    height: 11vh;
+    position: fixed;
+    top: 0;
+}
+.headerwrapper{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 30px;
+    border-bottom: 1px solid black;
+    background-color: white;
+}
+h4{
+    width: 20%;
+}
+.navlinks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 25%;
+    height: 100%;
+    font-size: 14px;
+}
+.navlinks > div{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+}
+hr{
+    width: 100%;
+    border: 2px solid black;
+    display: flex;
+    align-self: flex-end;
+}
+.header-icons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 10%;
+    justify-self: end;
+    justify-content: center;
+    font-size: 30px;
+    cursor: pointer;
+}
